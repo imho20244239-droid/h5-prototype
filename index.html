@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>你的校园气味人格是什么？</title>
+
+  <!-- 引入外部 CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="app">
+
+    <!-- ================= 页面一：H5 首页 ================= -->
+    <section class="page page-home active" id="pageHome">
+      <div class="top-space">
+        <p class="brand-label">超能植愈香氛系列 · 校园植愈之旅</p>
+
+        <h1 class="main-title">
+          你的校园<br />
+          气味人格是什么？
+        </h1>
+
+        <p class="subtitle">
+          洗掉疲惫，穿上松弛。<br />
+          从洗衣房出发，去一座身上的花园。
+        </p>
+
+        <button class="primary-btn" id="startBtn">
+          开始测试
+        </button>
+      </div>
+
+      <div class="home-visual">
+        <div class="washer">
+          <div class="washer-inner">
+            <span class="flower flower-1"></span>
+            <span class="flower flower-2"></span>
+            <span class="flower flower-3"></span>
+            <span class="bubble bubble-1"></span>
+            <span class="bubble bubble-2"></span>
+            <span class="bubble bubble-3"></span>
+          </div>
+        </div>
+      </div>
+
+      <p class="bottom-note">把日常，洗成花园。</p>
+    </section>
+
+
+    <!-- ================= 页面二：测试交互页 ================= -->
+    <section class="page page-quiz" id="pageQuiz">
+      <div class="quiz-bg-deco">
+        <span class="fiber-line line-1"></span>
+        <span class="fiber-line line-2"></span>
+        <span class="fiber-line line-3"></span>
+      </div>
+
+      <div class="quiz-header">
+        <p class="step-text">
+          <span id="currentStep">01</span> / 03
+        </p>
+
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+
+      <div class="quiz-card">
+        <p class="question-tag">校园气味人格测试</p>
+
+        <h2 class="question-title" id="questionTitle">
+          你最常出现在哪个校园场景？
+        </h2>
+
+        <div class="option-list" id="optionList">
+          <!-- JS 动态生成选项 -->
+        </div>
+      </div>
+
+      <button class="ghost-btn" id="backHomeBtn">
+        返回首页
+      </button>
+    </section>
+
+
+    <!-- ================= 页面三：结果海报页 ================= -->
+    <section class="page page-result" id="pageResult">
+      <div class="result-card" id="posterCard">
+        <p class="result-kicker">你的校园气味人格是</p>
+
+        <h2 class="result-title" id="resultTitle">
+          白鸢尾型
+        </h2>
+
+        <p class="result-desc" id="resultDesc">
+          清冷、自律、精致。你像图书馆清晨的一束光，干净、克制，却自带高级感。
+        </p>
+
+        <div class="plant-stage" id="plantStage">
+          <span class="plant-main"></span>
+          <span class="plant-side plant-left"></span>
+          <span class="plant-side plant-right"></span>
+          <span class="scent-dot dot-1"></span>
+          <span class="scent-dot dot-2"></span>
+          <span class="scent-dot dot-3"></span>
+        </div>
+
+        <div class="scene-tags" id="sceneTags">
+          <span>图书馆</span>
+          <span>面试</span>
+          <span>课堂汇报</span>
+        </div>
+
+        <div class="coupon-box">
+          <div class="qr-placeholder">
+            QR
+          </div>
+
+          <div class="coupon-info">
+            <p class="coupon-title">校园植愈补给站</p>
+            <p class="coupon-text">
+              截图保存专属海报，前往线下快闪点领取香气卡与优惠券。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="result-actions">
+        <button class="primary-btn small-btn" id="restartBtn">
+          再测一次
+        </button>
+
+        <button class="secondary-btn small-btn" id="copyBtn">
+          复制分享文案
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 引入外部 JS -->
+  <script src="script.js"></script>
+</body>
+</html>
